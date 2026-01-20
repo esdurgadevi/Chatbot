@@ -18,8 +18,16 @@ This project demonstrates the use of **Python**, **Streamlit**, and **AI APIs** 
 
 ---
 
+
 ## Demo
-*(Add a screenshot or GIF of your Streamlit interface here)*  
+<img width="1107" height="577" alt="image" src="https://github.com/user-attachments/assets/b4fd7764-ee0e-4edf-9d3a-0a9bcd06105c" />
+
+<img width="1032" height="597" alt="image" src="https://github.com/user-attachments/assets/d06857eb-6743-4138-985f-ff102cbf12bb" />
+
+<img width="1116" height="655" alt="image" src="https://github.com/user-attachments/assets/8c1e6236-4961-40ec-86fa-b89543499dbd" />
+
+<img width="1167" height="633" alt="image" src="https://github.com/user-attachments/assets/c3a63e1a-f6b7-4502-8691-000a6cdd2a0a" />
+
 
 Example queries:  
 - “Where can I get good biryani in Chennai?”  
